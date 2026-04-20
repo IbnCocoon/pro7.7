@@ -1,0 +1,122 @@
+[info]
+name=Init
+author=IbnCocoon
+version=1
+
+
+# coarse +-24st
+# fine 0-127 -> -100/+100ct
+# saw/square 0-1 -> off/on
+# pulsewidth 0-127 -> 10%/90%
+# sync 0-1
+# volume 0-127 
+[osc1]
+coarse=0
+fine=64
+saw=1
+square=0
+pulsewidth=64
+sync=0
+volume=127
+
+# tri 0-1
+# kbdtrack 0-1
+# lowfreq 0-1
+[osc2]
+coarse=0
+fine=64
+saw=0
+square=1
+tri=0
+pulsewidth=64
+kbdtrack=1
+lowfreq=0
+volume=0
+
+#cutoff 20-20000 (hz)
+#resonance 0-127
+#envamount 0-127
+#kbdtrack 0-127
+[filter]
+cutoff=15000
+resonance=0
+envamount=0
+kbdtrack=0
+
+# attack 1-7400 (ms)
+# decay 1-11000
+# sustain 0-127
+# release 1-11000
+[volenvelope]
+attack=15
+decay=100
+sustain=127
+release=100
+
+[filterenvelope]
+attack=15
+decay=100
+sustain=127
+release=100
+
+# frequency 1-2000 -> 0.01-20 (hz)
+# wavesaw/square/tri 0-1
+# fm1/2 0-1
+# pwm1/2 0-1
+# filter/amp 0-1
+# mix 0-127
+[lfo]
+frequency=100
+wavesaw=0
+wavesquare=0
+wavetri=1
+fm1=1
+fm2=0
+pwm1=0
+pwm2=0
+filter=0
+amp=0
+mix=127
+
+# freq/pulsewidth/filter 0-1
+# osc2amount/filenvamount 0-127
+[polymod]
+freq=0
+pulsewidth=0
+filter=0
+osc2amount=0
+filenvamount=0
+
+# volume 0-127
+[noise]
+volume=0
+
+# chorusI/II 0-1
+# delaytimeL/R 5-1000 (ms)
+# delayfeedbackL/R 0-127
+# delaymixL/R 0-127
+[fx]
+chorusI=0
+chorusII=0
+delaytimeL=1000
+delaytimeR=500
+delayfeedbackL=0
+delayfeedbackR=0
+delaymixL=0
+delaymixR=0
+
+# unison/legato 0-1
+# unisonvoices 1-5
+# spread/glide 0-127
+# ampscale 0-127
+# filscale 0-127 (64->no scale)
+# gain 0-127
+[global]
+unison=0
+legato=0
+unisonvoices=1
+spread=0
+glide=0
+ampscale=0
+filscale=64
+gain=10
